@@ -1,5 +1,6 @@
 {
   "Lua.workspace.library": [
     "/usr/share/hypr/stubs"
-  ]
+  ],
+  "stylua.disableVersionCheck": true
 }

@@ -64,6 +64,11 @@ require("windowRules")
 require("animations")
 require("SpecialFunctions")
 
+-- Keybinds
+require("Keybinds/hyprlandKeybinds")
+require("Keybinds/multimediaKeybinds")
+require("Keybinds/specialKeybinds")
+
 -- Default springs
 hl.animation({ leaf = "workspaces", enabled = true, speed = 2.5, bezier = "slide", style = "slide 100%" })
 hl.animation({ leaf = "workspacesIn", enabled = true, speed = 2.5, bezier = "slide", style = "slide 100%" })
@@ -211,25 +216,16 @@ hl.window_rule({
 	no_focus = true,
 })
 
--- Blur for Waybar
-hl.layer_rule({
-	name = "waybar-blur",
-	match = { namespace = "waybar" },
-	blur = true,
-	ignore_alpha = 0.1,
-})
-
--- Blur for Spotify
-hl.layer_rule({
-	name = "spotify-blur",
-	match = { namespace = "Spotify" },
-	blur = true
+hl.window_rule({
+	name = "spotify",
+	match = { class = "^([Ss]potify)$" },
+	workspace = "special:spotify",
 })
 
 hl.window_rule({
-	name = "spotify-blur",
-	match = { class = "^(Spotify)$" },
-	opacity = "0.9",
+	name = "discord",
+	match = { class = "^([Dd]iscord)$" },
+	workspace = "special:discord",
 })
 
 -- Layer rules also return a handle.

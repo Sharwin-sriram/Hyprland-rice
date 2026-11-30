@@ -25,7 +25,7 @@ hl.config({
 	},
 })
 
-local mainMod = "SUPER"
+local mainMod = "SUPER_L"
 local fileManager = "thunar"
 local terminal = "kitty"
 
