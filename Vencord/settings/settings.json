@@ -162,9 +162,6 @@
         "Experiments": {
             "enabled": false
         },
-        "ExpressionCloner": {
-            "enabled": false
-        },
         "F8Break": {
             "enabled": false
         },
@@ -548,6 +545,12 @@
         },
         "GifProviderSwitcher": {
             "enabled": false
+        },
+        "BetterYouTubeEmbeds": {
+            "enabled": true
+        },
+        "ExpressionManager": {
+            "enabled": false
         }
     },
     "uiElements": {
@@ -564,7 +567,8 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1791910973586
+        "settingsSyncVersion": 1795617807976
     },
-    "nativeTitleBar": false
+    "nativeTitleBar": false,
+    "disableBackgroundOptimization": true
 }
