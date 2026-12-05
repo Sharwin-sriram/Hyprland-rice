@@ -4,6 +4,7 @@ local mainMod = "SUPER_L"
 local ipc = "noctalia msg "
 local filemanager = "luciole"
 local noctalia = "noctalia msg panel-toggle "
+local lockscreen = "loginctl lock-session"
 
 local menu = noctalia .. "launcher"
 local clipboard = noctalia .. "clipboard"
@@ -25,5 +26,8 @@ hl.bind("ALT + TAB", hl.dsp.exec_cmd(ipc .. "window-switcher hold"))
 hl.bind("ALT + SHIFT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher hold reverse"))
 
 -- Screenshot
+hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd(ipc .. "screenshot-fullscreen pick"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
 
-hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
+-- lockscreen
+hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(lockscreen))

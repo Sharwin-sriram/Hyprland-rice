@@ -1,5 +1,7 @@
 local mainMod = "SUPER_L" -- Sets "Windows" key as main modifier
 
+local closeWindowBind = hl.bind(mainMod .. " + W", hl.dsp.window.close(), { repeating = true })
+
 hl.bind(mainMod .. " + Z", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 -- hl.bind(mainMod .. " + TAB", hl.dsp.layout("togglesplit")) -- dwindle only
@@ -36,6 +38,10 @@ hl.bind(mainMod .. "+ SHIFT + right", hl.dsp.window.swap({ prev = true }))
 -- Switch windows using CTRL SUPER ARROW KEYS
 hl.bind(mainMod .. " + CTRL + left", hl.dsp.focus({ workspace = "r-1" }))
 hl.bind(mainMod .. " + CTRL + right", hl.dsp.focus({ workspace = "r+1" }))
+
+-- Dynamically move windows between workspaces
+hl.bind(mainMod .. " + CTRL + SHIFT + left", hl.dsp.window.move({ workspace = "r-1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + right", hl.dsp.window.move({ workspace = "r+1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })

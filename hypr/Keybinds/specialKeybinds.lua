@@ -24,3 +24,6 @@ end)
 hl.bind(mainMod .. " + A", function()
 	openWorkspace("discord")
 end)
+
+-- hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:spotify" }))
+hl.bind(mainMod .. " + SHIFT + A", hl.dsp.window.move({ workspace = "special:discord" }))
