@@ -26,10 +26,10 @@ hl.config({
 })
 
 local mainMod = "SUPER_L"
-local fileManager = "thunar"
+local fileManager = "luciole"
 local terminal = "kitty"
 
-hl.bind(mainMod .. " + TAB", hl.plugin.scrolloverview.overview("toggle"))
+hl.bind(mainMod .. " + TAB", hl.plugin.scrolloverview.overview("toggle all"))
 -- hl.bind("SHIFT + RETURN", hl.plugin.scrolloverview.overview("toggle"))
 
 hl.define_submap("scrolloverview", function()

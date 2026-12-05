@@ -24,9 +24,8 @@ hl.monitor({
 
 --
 require("startupApps")
--- require("scrollOverview")
+require("scrollOverview")
 require("scrollingLayout")
-require("TabSwitch")
 
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----
@@ -65,9 +64,10 @@ require("animations")
 require("SpecialFunctions")
 
 -- Keybinds
-require("Keybinds/hyprlandKeybinds")
-require("Keybinds/multimediaKeybinds")
-require("Keybinds/specialKeybinds")
+require("Keybinds.hyprlandKeybinds")
+require("Keybinds.multimediaKeybinds")
+require("Keybinds.specialKeybinds")
+require("Keybinds.noctaliaKeybinds")
 
 -- Default springs
 hl.animation({ leaf = "workspaces", enabled = true, speed = 2.5, bezier = "slide", style = "slide 100%" })
