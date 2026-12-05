@@ -23,7 +23,6 @@ require("environmentVariables")
 -------------------------------
 require("Animations.springs")
 require("Animations.animations")
-require("SpecialFunctions")
 
 ----------------
 ----  MISC  ----
