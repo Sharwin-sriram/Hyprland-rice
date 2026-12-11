@@ -26,4 +26,4 @@ hl.bind(mainMod .. " + A", function()
 end)
 
 -- hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:spotify" }))
-hl.bind(mainMod .. " + SHIFT + A", hl.dsp.window.move({ workspace = "special:discord" }))
+-- hl.bind(mainMod .. " + SHIFT + A", hl.dsp.window.move({ workspace = "special:discord" }))

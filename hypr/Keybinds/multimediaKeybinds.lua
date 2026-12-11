@@ -27,7 +27,7 @@ hl.bind(
 hl.bind("F9",hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"))
 
 -- Power Button behaviours
-hl.bind("XF86PowerOff", hl.dsp.exec_cmd("loginctl lock-session"))
+hl.bind("XF86PowerOff", hl.dsp.exec_cmd("noctalia msg session lock-and-suspend"))
 
 -- LCD brightness
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })
@@ -43,4 +43,4 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 -- Trigger when the switch is toggled.
 -- hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("hyprlock"), { locked = true })
 -- Trigger when the switch is turning off.
-hl.bind("switch:off:Lid Switch", hl.dsp.exec_cmd("hyprlock"), { locked = true })
+hl.bind("switch:off:Lid Switch", hl.dsp.exec_cmd("noctalia msg session lock-and-suspend"), { locked = true })
