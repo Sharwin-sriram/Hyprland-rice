@@ -3,7 +3,7 @@
 ------------------
 hl.monitor({
 	output = "",
-	mode = "1920x1200@165",
+	mode = "1920x1200@60",
 	position = "0x0",
 	scale = "1",
 	-- cm    = "srgb" -- "srgb" or "auto" or  "dcip3"

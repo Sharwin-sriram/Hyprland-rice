@@ -31,6 +31,12 @@ hl.window_rule({
 	workspace = "1",
 })
 
+hl.window_rule({
+	name = "code-workspace",
+	match = { class = "^([Cc]ode-oss)$" },
+	workspace = "2",
+})
+
 local suppressMaximizeRule = hl.window_rule({
 	-- Ignore maximize requests from all apps.
 	name = "suppress-maximize-events",
