@@ -1,9 +1,21 @@
 schema_version = 1
 
 [browser]
-background_opacity = 0.5
+always_show_status_bar = true
+background_opacity = 0.78
+corner_radius_scale = 0.9
+directories_first = true
+group_by = "none"
+hidden_last = false
 list_icon_size = 48
-show_hidden = false
+preview_width = 336
+show_hidden = true
 show_preview = false
 show_sidebar = true
-view_mode = "list"
+sidebar_width = 190
+single_click_location_edit = true
+sort_by = "name"
+sort_descending = false
+time_format = "12h"
+typing_mode = "filter"
+view_mode = "grid"

@@ -2,12 +2,30 @@
 ---- MONITORS ----
 ------------------
 hl.monitor({
-	output = "",
-	mode = "1920x1200@60",
+	output = "eDP-1",
+	mode = "1920x1200@165",
+	position = "1920x0",
+	scale = "1",
+	-- cm    = "srgb" -- "srgb" or "auto" or  "dcip3"
+	-- transform = 1 -- To rotate the display
+})
+
+hl.monitor({
+	output = "HEADLESS-2",
+	mode = "1920x1080@144",
 	position = "0x0",
 	scale = "1",
 	-- cm    = "srgb" -- "srgb" or "auto" or  "dcip3"
 	-- transform = 1 -- To rotate the display
+})
+
+hl.monitor({
+	output = "DP-2",
+	mode = "1920x1080@180",
+	position = "-1920x0",
+	scale = "1",
+	-- cm    = "srgb" -- "srgb" or "auto" or  "dcip3"
+	transform = 1 -- To rotate the display
 })
 
 --

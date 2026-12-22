@@ -1,8 +1,0 @@
-{
-  "qml.languageServer.enabled": true,
-  "[qml]": {
-    "editor.defaultFormatter": "Delgan.qml-format",
-    "editor.formatOnSave": true,
-    "editor.tabSize": 2
-  }
-}
