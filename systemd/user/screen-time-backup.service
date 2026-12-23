@@ -1,0 +1,6 @@
+[Unit]
+Description=Copy Noctalia screen time file
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/cron/copy_screen_time.sh
